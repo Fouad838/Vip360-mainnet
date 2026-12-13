@@ -1,4 +1,3 @@
-
 const API = "https://api.minepi.com/v2/payments/";
 
 async function pi(path, body) {
